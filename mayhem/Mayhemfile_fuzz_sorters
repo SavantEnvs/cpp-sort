@@ -1,0 +1,9 @@
+project: savantenvs/cpp-sort
+target: fuzz_sorters
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sorters/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sorters
+    libfuzzer: true
+    timeout: 5

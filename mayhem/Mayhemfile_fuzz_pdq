@@ -1,0 +1,9 @@
+project: savantenvs/cpp-sort
+target: fuzz_pdq
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pdq/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pdq
+    libfuzzer: true
+    timeout: 5
